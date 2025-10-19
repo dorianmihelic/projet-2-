@@ -1,0 +1,9 @@
+/* css/components/avatar.css */
+.avatar {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid var(--teal);
+  display: block;
+}

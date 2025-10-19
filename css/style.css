@@ -1,0 +1,48 @@
+/* css/style.css */
+/* Importing component files */
+@import url("components/avatar.css");
+@import url("components/banner.css");
+@import url("components/button.css");
+@import url("components/cards.css");
+
+/* General style rules for fonts and colors */
+:root {
+  --teal: #008b8b;        /* bleu canard */
+  --teal-dark: #006d73;
+  --text: #1a1a1a;
+  --bg: #f7fbfc;
+}
+
+html, body { margin: 0; padding: 0; }
+
+body {
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+  color: var(--text);
+  background: var(--bg);
+}
+
+h1, h2, h3 {
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  margin-top: 0.2em;
+  margin-bottom: 0.6em;
+}
+
+h1 { color: var(--teal-dark); }
+h2, h3 { color: var(--teal); }
+
+a { text-decoration: none; color: var(--teal); }
+a:hover { color: var(--teal-dark); }
+
+.container {
+  width: 900px;
+  margin: 40px auto;
+}
+
+@media (max-width: 960px) { .container { width: 700px; } }
+@media (max-width: 720px) { .container { width: 500px; } }
+@media (max-width: 540px) {
+  .container { width: 320px; }
+  body { font-size: 16px; }
+}
